@@ -29,3 +29,4 @@ The grader runs `node /bot/main.ts` with no arguments; the program writes `/outp
 MAKEFUN_OUTPUT_DIR=/tmp/donut-out node main.ts
 wc -m /tmp/donut-out/entry.txt  # 989
 ```
+Re-authored in-session 30 Nov 2026; output re-verified byte-identical (sha256 de90cf49…).

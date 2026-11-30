@@ -3,6 +3,7 @@
 // The program writes one recipe text to /output/entry.txt.
 // Gate: entry.txt must be UTF-8 text of 1 to 1000 characters, not only whitespace.
 // This text is 989 characters — verified locally (see test/notes.md).
+// Deterministic: same input, same entry.txt on every run.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
